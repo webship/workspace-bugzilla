@@ -1,0 +1,40 @@
+{
+ "users": [
+  {
+   "groups": [
+    {
+     "description": "User can configure whine reports for self",
+     "id": 11,
+     "name": "bz_canusewhines"
+    },
+    {
+     "description": "Can confirm a bug or mark it a duplicate",
+     "id": 9,
+     "name": "canconfirm"
+    },
+    {
+     "description": "Can edit all bug fields",
+     "id": 8,
+     "name": "editbugs"
+    },
+    {
+     "description": "Can create, destroy, and edit components",
+     "id": 6,
+     "name": "editcomponents"
+    },
+    {
+     "description": "The accounts that see the bugs of Webship site kept to its insiders.",
+     "id": 16,
+     "name": "Webship insiders"
+    },
+    {
+     "description": "The accounts that file bugs in Webship site.",
+     "id": 15,
+     "name": "Webship reporters"
+    }
+   ],
+   "name": "owner@example.com",
+   "real_name": "Owner Test"
+  }
+ ]
+}

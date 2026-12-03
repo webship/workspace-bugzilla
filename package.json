@@ -1,0 +1,121 @@
+{
+  "name": "@webship.co/workspace-bugzilla",
+  "version": "1.0.0",
+  "description": "Bugzilla for Webship Workspace: the builder (`cmd-bugzilla-project.sh`, a site of the open-source bug tracker from its code at a pinned commit, served by Bugzilla's own image built once per container engine, on the project's own MariaDB, in containers: DDEV by default, Docker Compose, Podman and Kubernetes too, with the default accounts in their groups, a sample product and its bugs) and its tool in every sites folder, the Bugzilla step pack wired into the testing setup, the bugs of a Bugzilla as work items of the tracker family (list, read, analyze, and do the work with the workspace's AI CLI on a branch; comments, statuses, keywords, assignees and new bugs after a person's click, writes off by default, over JSON-RPC with the API key in the request's body), and its AI items in their folders.",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "license": "ISC",
+  "engines": {
+    "node": ">=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/webship/workspace-bugzilla.git"
+  },
+  "files": [
+    "dist/src",
+    "ai",
+    "commands",
+    "config",
+    "features",
+    "scripts",
+    "testing",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "workspacePlugin": {
+    "name": "bugzilla",
+    "label": "Bugzilla",
+    "summary": "A builder for Bugzilla sites with a sample product and its bugs; its bugs as work items",
+    "needs": [
+      [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "ai-agents",
+      "ai-skills",
+      "ai-commands",
+      "ai-prompts"
+    ],
+    "typeActions": {
+      "bugzilla": [
+        "sites",
+        "code"
+      ]
+    },
+    "settingsFile": "plugin.bugzilla.settings.yml",
+    "settingsTemplate": "config/plugin.bugzilla.settings.yml",
+    "labels": "config/settings.labels.yml",
+    "commands": {
+      "types": [
+        "sites"
+      ],
+      "workspaces": [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "files": [
+        "commands/cmd-bugzilla-project.sh",
+        "commands/cmd-tools-bugzilla-cli.sh"
+      ]
+    },
+    "scripts": {
+      "functions": [
+        "scripts/functions/fun-bugzilla.sh"
+      ],
+      "args": [
+        "scripts/args/arg-bugzilla.sh",
+        "scripts/args/arg-bugzilla-cli.sh"
+      ],
+      "machine": [
+        "scripts/docker-compose.bugzilla.yaml",
+        "scripts/bugzilla-site.pl",
+        "scripts/bugzilla-serve.sh",
+        "scripts/bugzilla-httpd.conf",
+        "testing/site.feature"
+      ]
+    },
+    "ai": {
+      "agents": [
+        "ai/agents/bugzilla-site-builder.md",
+        "ai/agents/bugzilla-tester.md",
+        "ai/agents/bugzilla-issue-worker.md"
+      ],
+      "skills": [
+        "ai/skills/bugzilla-scenarios"
+      ],
+      "commands": [
+        "ai/commands/bugzilla-test.md"
+      ],
+      "prompts": [
+        "ai/prompts/bugzilla-build-and-test.md",
+        "ai/prompts/bugzilla-issue-to-branch.md"
+      ]
+    },
+    "features": [
+      "features/bugzilla.feature",
+      "features/bugzilla-runtimes.feature"
+    ],
+    "featuresSite": "cmd-bugzilla-project.sh ci-bugzilla --install --add-users --sample-content --runtime docker"
+  },
+  "dependencies": {
+    "@webship.co/workspace-tracker": "^1.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@webship.co/workspace-plugin-api": "^1.0.11",
+    "typescript": "^5.9.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

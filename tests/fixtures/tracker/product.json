@@ -1,0 +1,26 @@
+{
+ "products": [
+  {
+   "components": [
+    {
+     "default_assigned_to": "developer@example.com",
+     "default_qa_contact": "",
+     "is_active": true,
+     "name": "Back end"
+    },
+    {
+     "default_assigned_to": "developer@example.com",
+     "default_qa_contact": "",
+     "is_active": true,
+     "name": "Interface"
+    }
+   ],
+   "versions": [
+    {
+     "is_active": true,
+     "name": "unspecified"
+    }
+   ]
+  }
+ ]
+}
