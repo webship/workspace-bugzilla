@@ -40,7 +40,7 @@ test('the manifest names the platform, and every file it names ships', () => {
   assert.deepStrictEqual(manifest.typeActions, { bugzilla: ['sites', 'code'] });
   const names = manifest.scripts.machine.map((f: string) => path.basename(f));
   assert.strictEqual(new Set(names).size, names.length, 'the machine files have names of their own');
-  for (const f of ['scripts/bugzilla-site.pl', 'scripts/bugzilla-serve.sh', 'scripts/bugzilla-httpd.conf', 'scripts/docker-compose.bugzilla.yaml']) {
+  for (const f of ['scripts/bugzilla-site.pl', 'scripts/bugzilla-serve.sh', 'scripts/bugzilla-httpd.conf', 'scripts/bugzilla-sizelimit.pl', 'scripts/docker-compose.bugzilla.yaml']) {
     assert.ok(manifest.scripts.machine.includes(f), `${f} is placed with the plugin`);
   }
   assert.strictEqual(manifest.featuresSite, 'cmd-bugzilla-project.sh ci-bugzilla --install --add-users --sample-content --runtime docker');
@@ -103,6 +103,8 @@ test('the web server: Apache with mod_perl as the project\'s user on its own por
   const serve = read('scripts/bugzilla-serve.sh');
   assert.match(serve, /setup\.done.*localconfig.*data\/params\.json.*\/dev\/tcp\/db\/3306/s, 'it waits for the end of the setup and the database');
   assert.match(FUN, /date -u \+%FT%TZ > "\$\{project_path\}\/\$\{BUGZILLA_FILES\}\/setup\.done" ;/, 'the builder marks the setup done once checksetup.pl ended well');
+  assert.match(conf, /^PerlPostConfigRequire \/var\/www\/html\/workspace-bugzilla\/bugzilla-sizelimit\.pl$/m, 'after Bugzilla\'s own setup, its size limit');
+  assert.match(read('scripts/bugzilla-sizelimit.pl'), /set_max_unshared_size\(180_000\)/, 'a limit its processes do not pass at once');
   assert.match(conf, /^KeepAlive Off$/m, 'no kept-alive connection to a process Apache2::SizeLimit ends after its request');
   assert.match(conf, /^ErrorLog "\|\/bin\/cat"$/m, 'the logs through a pipe: /dev/stderr is not the project user\'s to open on every runtime');
   assert.match(serve, /exec apache2 -f "\$\{here\}\/bugzilla-httpd\.conf" -DFOREGROUND/);

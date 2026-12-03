@@ -59,15 +59,17 @@ into the project's `bugzilla/` folder, and builds Bugzilla's image from Bugzilla
 only when that tag is missing in the runtime's engine, and says so first: **about 20 minutes the first time** (mostly
 Ubuntu's packages), once per engine and per Bugzilla commit. DDEV and Kubernetes (kind) take Docker's image; Podman
 copies Docker's when Docker has it (`docker save | podman load`, about a minute), else builds its own. With the image
-there, a build takes about half a minute on Docker Compose (30 s on a laptop), and three to five minutes on DDEV,
-most of it DDEV's own start. `docker builder prune` leaves the image; `docker image rm` removes it.
+there, a build takes about half a minute on Docker Compose (30 to 34 s on a laptop), two and a half on Podman
+(147 s, the copy from Docker included) and about two minutes on DDEV and Kubernetes (109 s and 102 s). `docker builder prune` leaves the image; `docker image rm` removes it.
 
 **The site.** On DDEV the image is a service of a generic project, at `https://mysite.ddev.site`; the project's web
 container keeps the mail catcher at `https://mysite.ddev.site:8026`, where Bugzilla's mail goes. On Docker Compose,
 Podman and Kubernetes the image is the web container's, at the address the runtime gives it. On every runtime its
 container runs as the project's user, with the project folder where the image keeps its code, so Bugzilla's code, its
 `data/` and its `localconfig` are the project's own; Apache with mod_perl listens on port 8080 of its container, on the
-plugin's own configuration (`bugzilla-httpd.conf`), and waits for the database and the setup before it starts. Its
+plugin's own configuration (`bugzilla-httpd.conf`: four processes at most, a size limit of 180 MB for each,
+`bugzilla-sizelimit.pl`, in the place of Bugzilla's 45 MB, which its processes pass at once), and waits for the
+database and the end of the setup before it starts. Its
 database is the project's MariaDB 11.4, and it holds everything, the attachments too: the row's Backup and Import serve
 a site as they serve any project. Lando and Docksal are not proven for Bugzilla yet: the builder says so and stops
 before it changes anything.

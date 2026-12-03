@@ -109,7 +109,7 @@ function bugzilla_enter_project() {
 }
 
 # The plugin's scripts a site keeps a copy of (workspace-bugzilla/).
-readonly BUGZILLA_SCRIPTS='bugzilla-site.pl bugzilla-serve.sh bugzilla-httpd.conf';
+readonly BUGZILLA_SCRIPTS='bugzilla-site.pl bugzilla-serve.sh bugzilla-httpd.conf bugzilla-sizelimit.pl';
 
 # The site's copies of the plugin's scripts, brought up to the installed plugin's, so a plugin updated with --install
 # reaches the sites built before it. The site's own values (workspace-bugzilla/env) stay.

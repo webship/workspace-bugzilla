@@ -81,6 +81,7 @@
         "scripts/bugzilla-site.pl",
         "scripts/bugzilla-serve.sh",
         "scripts/bugzilla-httpd.conf",
+        "scripts/bugzilla-sizelimit.pl",
         "testing/site.feature"
       ]
     },
