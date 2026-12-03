@@ -47,7 +47,7 @@ allow_web:
     "true": "On"
 comments_from:
   label: Comments the AI reads
-  info: 'Members: only comments by the site's administrators and the accounts with editbugs, or a default assignee of the product (default). All, or none.'
+  info: 'Members: only comments by the site''s administrators and the accounts with editbugs, or a default assignee of the product (default). All, or none.'
   options:
     members: "Administrators and developers (default)"
     all: "All comments"

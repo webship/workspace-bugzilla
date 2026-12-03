@@ -28,7 +28,7 @@ Feature: A Bugzilla site on Docker Compose, Podman and Kubernetes
      When I open "/index.cgi?GoAheadAndLogIn=1" on the "docker" site
      Then I should see "Your Email Address"
       And I should see "Password"
-      And I should see "Lost password"
+      And I should see "Reset Password"
 
   @needs-runtime-podman @needs-platform-bugzilla
   Scenario: A site built on Podman runs at its own address, with the PODMAN menu
@@ -51,7 +51,7 @@ Feature: A Bugzilla site on Docker Compose, Podman and Kubernetes
      When I open "/index.cgi?GoAheadAndLogIn=1" on the "podman" site
      Then I should see "Your Email Address"
       And I should see "Password"
-      And I should see "Lost password"
+      And I should see "Reset Password"
 
   @needs-runtime-kubernetes @needs-platform-bugzilla
   Scenario: A site built on Kubernetes runs at the address of its node, with the K8S menu
@@ -74,4 +74,4 @@ Feature: A Bugzilla site on Docker Compose, Podman and Kubernetes
      When I open "/index.cgi?GoAheadAndLogIn=1" on the "kubernetes" site
      Then I should see "Your Email Address"
       And I should see "Password"
-      And I should see "Lost password"
+      And I should see "Reset Password"

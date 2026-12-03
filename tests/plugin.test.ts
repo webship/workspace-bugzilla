@@ -197,6 +197,17 @@ test('the functions carry the names the core\'s tools look for, and run Bugzilla
   assert.ok(upgrade.indexOf('bugzilla_fetch') < upgrade.indexOf('bugzilla_checksetup') && upgrade.indexOf('bugzilla_checksetup') < upgrade.indexOf('ddev restart'), 'an upgrade: the code, checksetup.pl, then the server again');
 });
 
+test('the settings template and its labels are YAML, and every key has a label', () => {
+  const yaml = (f: string) => spawnSync('python3', ['-c', 'import json, sys, yaml; print(json.dumps(yaml.safe_load(open(sys.argv[1]))))', path.join(PKG, f)], { encoding: 'utf8' });
+  const settings = yaml(manifest.settingsTemplate);
+  const labels = yaml(manifest.labels);
+  assert.strictEqual(settings.status, 0, settings.stderr);
+  assert.strictEqual(labels.status, 0, labels.stderr);
+  const keys = Object.keys(JSON.parse(settings.stdout));
+  const labelled = JSON.parse(labels.stdout);
+  for (const k of keys) assert.ok(labelled[k] && labelled[k].label, `${k} has a label`);
+});
+
 test('the assistant is told how to build, test and connect a site', () => {
   const told = assistantContext();
   for (const c of COMMANDS) assert.ok(told.includes(c), `the assistant is told about ${c}`);
