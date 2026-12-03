@@ -1,0 +1,45 @@
+{
+ "bugs": {
+  "1": {
+   "comments": [
+    {
+     "attachment_id": null,
+     "bug_id": 1,
+     "count": 0,
+     "creation_time": "2026-11-28T19:00:58Z",
+     "creator": "reporter@example.com",
+     "id": 1,
+     "is_private": false,
+     "tags": [],
+     "text": "After a wrong password the email address field is empty again.",
+     "time": "2026-11-28T19:00:58Z"
+    },
+    {
+     "attachment_id": null,
+     "bug_id": 1,
+     "count": 1,
+     "creation_time": "2026-11-28T19:00:58Z",
+     "creator": "developer@example.com",
+     "id": 2,
+     "is_private": false,
+     "tags": [],
+     "text": "Reproduced: the redirect clears the field.",
+     "time": "2026-11-28T19:00:58Z"
+    },
+    {
+     "attachment_id": null,
+     "bug_id": 1,
+     "count": 2,
+     "creation_time": "2026-11-28T19:08:57Z",
+     "creator": "reporter@example.com",
+     "id": 13,
+     "is_private": false,
+     "tags": [],
+     "text": "Webship test comment: it happens in every browser.",
+     "time": "2026-11-28T19:08:57Z"
+    }
+   ]
+  }
+ },
+ "comments": {}
+}

@@ -1,0 +1,182 @@
+{
+ "fields": [
+  {
+   "display_name": "Status",
+   "id": 9,
+   "is_custom": false,
+   "is_mandatory": false,
+   "is_on_bug_entry": false,
+   "name": "bug_status",
+   "type": 2,
+   "value_field": null,
+   "values": [
+    {
+     "can_change_to": [
+      {
+       "comment_required": false,
+       "name": "UNCONFIRMED"
+      },
+      {
+       "comment_required": false,
+       "name": "CONFIRMED"
+      },
+      {
+       "comment_required": false,
+       "name": "IN_PROGRESS"
+      }
+     ],
+     "is_open": true,
+     "name": null,
+     "sort_key": 0,
+     "sortkey": 0,
+     "visibility_values": []
+    },
+    {
+     "can_change_to": [
+      {
+       "comment_required": false,
+       "name": "CONFIRMED"
+      },
+      {
+       "comment_required": false,
+       "name": "IN_PROGRESS"
+      },
+      {
+       "comment_required": false,
+       "name": "RESOLVED"
+      }
+     ],
+     "is_open": true,
+     "name": "UNCONFIRMED",
+     "sort_key": 100,
+     "sortkey": 100,
+     "visibility_values": []
+    },
+    {
+     "can_change_to": [
+      {
+       "comment_required": false,
+       "name": "IN_PROGRESS"
+      },
+      {
+       "comment_required": false,
+       "name": "RESOLVED"
+      }
+     ],
+     "is_open": true,
+     "name": "CONFIRMED",
+     "sort_key": 200,
+     "sortkey": 200,
+     "visibility_values": []
+    },
+    {
+     "can_change_to": [
+      {
+       "comment_required": false,
+       "name": "CONFIRMED"
+      },
+      {
+       "comment_required": false,
+       "name": "RESOLVED"
+      }
+     ],
+     "is_open": true,
+     "name": "IN_PROGRESS",
+     "sort_key": 300,
+     "sortkey": 300,
+     "visibility_values": []
+    },
+    {
+     "can_change_to": [
+      {
+       "comment_required": false,
+       "name": "UNCONFIRMED"
+      },
+      {
+       "comment_required": false,
+       "name": "CONFIRMED"
+      },
+      {
+       "comment_required": false,
+       "name": "VERIFIED"
+      }
+     ],
+     "is_open": false,
+     "name": "RESOLVED",
+     "sort_key": 400,
+     "sortkey": 400,
+     "visibility_values": []
+    },
+    {
+     "can_change_to": [
+      {
+       "comment_required": false,
+       "name": "UNCONFIRMED"
+      },
+      {
+       "comment_required": false,
+       "name": "CONFIRMED"
+      }
+     ],
+     "is_open": false,
+     "name": "VERIFIED",
+     "sort_key": 500,
+     "sortkey": 500,
+     "visibility_values": []
+    }
+   ],
+   "visibility_field": null,
+   "visibility_values": []
+  },
+  {
+   "display_name": "Resolution",
+   "id": 12,
+   "is_custom": false,
+   "is_mandatory": false,
+   "is_on_bug_entry": false,
+   "name": "resolution",
+   "type": 2,
+   "value_field": null,
+   "values": [
+    {
+     "name": "",
+     "sort_key": 100,
+     "sortkey": 100,
+     "visibility_values": []
+    },
+    {
+     "name": "FIXED",
+     "sort_key": 200,
+     "sortkey": 200,
+     "visibility_values": []
+    },
+    {
+     "name": "INVALID",
+     "sort_key": 300,
+     "sortkey": 300,
+     "visibility_values": []
+    },
+    {
+     "name": "WONTFIX",
+     "sort_key": 400,
+     "sortkey": 400,
+     "visibility_values": []
+    },
+    {
+     "name": "DUPLICATE",
+     "sort_key": 500,
+     "sortkey": 500,
+     "visibility_values": []
+    },
+    {
+     "name": "WORKSFORME",
+     "sort_key": 600,
+     "sortkey": 600,
+     "visibility_values": []
+    }
+   ],
+   "visibility_field": null,
+   "visibility_values": []
+  }
+ ]
+}

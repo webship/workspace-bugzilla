@@ -1,0 +1,60 @@
+{
+ "bugs": [
+  {
+   "actual_time": 0,
+   "alias": [],
+   "assigned_to": "developer@example.com",
+   "assigned_to_detail": {
+    "email": "developer@example.com",
+    "id": 3,
+    "name": "developer@example.com",
+    "real_name": "Developer Test"
+   },
+   "blocks": [
+    4
+   ],
+   "cc": [],
+   "cc_detail": [],
+   "classification": "Unclassified",
+   "component": "Back end",
+   "creation_time": "2026-11-28T19:00:58Z",
+   "creator": "reporter@example.com",
+   "creator_detail": {
+    "email": "reporter@example.com",
+    "id": 4,
+    "name": "reporter@example.com",
+    "real_name": "Reporter Test"
+   },
+   "deadline": null,
+   "depends_on": [],
+   "dupe_of": null,
+   "estimated_time": 0,
+   "flags": [],
+   "groups": [],
+   "id": 3,
+   "is_cc_accessible": true,
+   "is_confirmed": true,
+   "is_creator_accessible": true,
+   "is_open": false,
+   "keywords": [],
+   "last_change_time": "2026-11-28T19:00:58Z",
+   "op_sys": "All",
+   "platform": "All",
+   "priority": "High",
+   "product": "Webship site",
+   "qa_contact": "",
+   "remaining_time": 0,
+   "resolution": "FIXED",
+   "see_also": [],
+   "severity": "major",
+   "status": "RESOLVED",
+   "summary": "Attachments larger than 2 MB fail",
+   "target_milestone": "---",
+   "update_token": "1796318147-eeM1XKr7shyEcwqGjHEs_MS_Rd_MEo5YXil4779_lk4",
+   "url": "",
+   "version": "unspecified",
+   "whiteboard": ""
+  }
+ ],
+ "faults": []
+}

@@ -1,0 +1,93 @@
+{
+ "bugs": [
+  {
+   "assigned_to": "developer@example.com",
+   "assigned_to_detail": {
+    "email": "developer@example.com",
+    "id": 3,
+    "name": "developer@example.com",
+    "real_name": "Developer Test"
+   },
+   "component": "Interface",
+   "id": 1,
+   "is_open": true,
+   "keywords": [
+    "login"
+   ],
+   "last_change_time": "2026-11-28T19:08:57Z",
+   "resolution": "",
+   "status": "IN_PROGRESS",
+   "summary": "The login page does not keep the email address"
+  },
+  {
+   "assigned_to": "developer@example.com",
+   "assigned_to_detail": {
+    "email": "developer@example.com",
+    "id": 3,
+    "name": "developer@example.com",
+    "real_name": "Developer Test"
+   },
+   "component": "Back end",
+   "id": 2,
+   "is_open": true,
+   "keywords": [
+    "export"
+   ],
+   "last_change_time": "2026-11-28T19:11:18Z",
+   "resolution": "",
+   "status": "CONFIRMED",
+   "summary": "Exported reports have no date"
+  },
+  {
+   "assigned_to": "developer@example.com",
+   "assigned_to_detail": {
+    "email": "developer@example.com",
+    "id": 3,
+    "name": "developer@example.com",
+    "real_name": "Developer Test"
+   },
+   "component": "Back end",
+   "id": 5,
+   "is_open": true,
+   "keywords": [],
+   "last_change_time": "2026-11-28T19:00:58Z",
+   "resolution": "",
+   "status": "CONFIRMED",
+   "summary": "The release checklist of the site"
+  },
+  {
+   "assigned_to": "developer@example.com",
+   "assigned_to_detail": {
+    "email": "developer@example.com",
+    "id": 3,
+    "name": "developer@example.com",
+    "real_name": "Developer Test"
+   },
+   "component": "Interface",
+   "id": 6,
+   "is_open": true,
+   "keywords": [],
+   "last_change_time": "2026-11-28T19:00:58Z",
+   "resolution": "",
+   "status": "UNCONFIRMED",
+   "summary": "The search does not find words with an apostrophe"
+  },
+  {
+   "assigned_to": "developer@example.com",
+   "assigned_to_detail": {
+    "email": "developer@example.com",
+    "id": 3,
+    "name": "developer@example.com",
+    "real_name": "Developer Test"
+   },
+   "component": "Interface",
+   "id": 7,
+   "is_open": true,
+   "keywords": [],
+   "last_change_time": "2026-11-28T19:05:32Z",
+   "resolution": "",
+   "status": "CONFIRMED",
+   "summary": "Webship test: the page title is wrong"
+  }
+ ]
+}

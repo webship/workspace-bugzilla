@@ -1,0 +1,69 @@
+{
+ "bugs": [
+  {
+   "actual_time": 0,
+   "alias": [],
+   "assigned_to": "developer@example.com",
+   "assigned_to_detail": {
+    "email": "developer@example.com",
+    "id": 3,
+    "name": "developer@example.com",
+    "real_name": "Developer Test"
+   },
+   "blocks": [],
+   "cc": [
+    "owner@example.com"
+   ],
+   "cc_detail": [
+    {
+     "email": "owner@example.com",
+     "id": 2,
+     "name": "owner@example.com",
+     "real_name": "Owner Test"
+    }
+   ],
+   "classification": "Unclassified",
+   "component": "Interface",
+   "creation_time": "2026-11-28T19:00:58Z",
+   "creator": "reporter@example.com",
+   "creator_detail": {
+    "email": "reporter@example.com",
+    "id": 4,
+    "name": "reporter@example.com",
+    "real_name": "Reporter Test"
+   },
+   "deadline": null,
+   "depends_on": [],
+   "dupe_of": null,
+   "estimated_time": 0,
+   "flags": [],
+   "groups": [],
+   "id": 1,
+   "is_cc_accessible": true,
+   "is_confirmed": true,
+   "is_creator_accessible": true,
+   "is_open": true,
+   "keywords": [
+    "login"
+   ],
+   "last_change_time": "2026-11-28T19:08:57Z",
+   "op_sys": "All",
+   "platform": "All",
+   "priority": "Normal",
+   "product": "Webship site",
+   "qa_contact": "",
+   "remaining_time": 0,
+   "resolution": "",
+   "see_also": [],
+   "severity": "minor",
+   "status": "IN_PROGRESS",
+   "summary": "The login page does not keep the email address",
+   "target_milestone": "---",
+   "update_token": "1796318147-5K5e8I_O3U0NgOj56cnzSStdk5UrrRHetcSYzPTuVCg",
+   "url": "",
+   "version": "unspecified",
+   "whiteboard": ""
+  }
+ ],
+ "faults": []
+}

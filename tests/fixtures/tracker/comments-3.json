@@ -1,0 +1,57 @@
+{
+ "bugs": {
+  "3": {
+   "comments": [
+    {
+     "attachment_id": null,
+     "bug_id": 3,
+     "count": 0,
+     "creation_time": "2026-11-28T19:00:58Z",
+     "creator": "reporter@example.com",
+     "id": 4,
+     "is_private": false,
+     "tags": [],
+     "text": "An upload of a 3 MB file ends with an error page.",
+     "time": "2026-11-28T19:00:58Z"
+    },
+    {
+     "attachment_id": 1,
+     "bug_id": 3,
+     "count": 1,
+     "creation_time": "2026-11-28T19:00:58Z",
+     "creator": "reporter@example.com",
+     "id": 5,
+     "is_private": false,
+     "tags": [],
+     "text": "Created attachment 1\nThe error the upload ends with",
+     "time": "2026-11-28T19:00:58Z"
+    },
+    {
+     "attachment_id": null,
+     "bug_id": 3,
+     "count": 2,
+     "creation_time": "2026-11-28T19:00:58Z",
+     "creator": "developer@example.com",
+     "id": 6,
+     "is_private": false,
+     "tags": [],
+     "text": "Fixed with a larger upload limit.",
+     "time": "2026-11-28T19:00:58Z"
+    },
+    {
+     "attachment_id": null,
+     "bug_id": 3,
+     "count": 3,
+     "creation_time": "2026-11-28T19:00:58Z",
+     "creator": "reporter@example.com",
+     "id": 7,
+     "is_private": false,
+     "tags": [],
+     "text": "Confirmed: a 3 MB file goes through now.",
+     "time": "2026-11-28T19:00:58Z"
+    }
+   ]
+  }
+ },
+ "comments": {}
+}
