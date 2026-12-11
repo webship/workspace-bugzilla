@@ -44,7 +44,7 @@ test('the manifest names the platform, and every file it names ships', () => {
     assert.ok(manifest.scripts.machine.includes(f), `${f} is placed with the plugin`);
   }
   assert.strictEqual(manifest.featuresSite, 'cmd-bugzilla-project.sh ci-bugzilla --install --add-users --sample-content --runtime docker');
-  assert.deepStrictEqual(pkg.dependencies, { '@webship.co/workspace-tracker': '^1.0.2' });
+  assert.deepStrictEqual(pkg.dependencies, { '@webship.co/workspace-tracker': '^1.0.3' });
 });
 
 test('every command finds the workspace by itself, names its folder, and sources its args from where the installer puts them', () => {
