@@ -1,10 +1,14 @@
 {
   "name": "@webship.co/workspace-bugzilla",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Bugzilla for Webship Workspace: the builder (`cmd-bugzilla-project.sh`, a site of the open-source bug tracker from its code at a pinned commit, served by Bugzilla's own image built once per container engine, on the project's own MariaDB, in containers: DDEV by default, Docker Compose, Podman and Kubernetes too, with the default accounts in their groups, a sample product and its bugs) and its tool in every sites folder, the Bugzilla step pack wired into the testing setup, the bugs of a Bugzilla as work items of the tracker family (list, read, analyze, and do the work with the workspace's AI CLI on a branch; comments, statuses, keywords, assignees and new bugs after a person's click, writes off by default, over JSON-RPC with the API key in the request's body), and its AI items in their folders.",
   "main": "dist/src/index.js",
   "types": "dist/src/index.d.ts",
   "license": "ISC",
+  "funding": {
+    "type": "individual",
+    "url": "https://webship.co/sponsor"
+  },
   "engines": {
     "node": ">=24"
   },

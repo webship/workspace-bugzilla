@@ -203,6 +203,10 @@ run closes the bugs it made; `--tidy` removes them.
 | Prompt | `bugzilla-build-and-test` | Build a site and prove it with its first feature |
 | Prompt | `bugzilla-issue-to-branch` | Work a bug on a branch |
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 ISC (see `LICENSE`). Bugzilla itself is MPL-2.0: the builder fetches its code and builds its image from its own
