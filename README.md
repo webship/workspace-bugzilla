@@ -1,5 +1,9 @@
 # @webship.co/workspace-bugzilla
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-bugzilla) · [GitHub](https://github.com/webship/workspace-bugzilla) · [Issues](https://github.com/webship/workspace-bugzilla/issues) · [Releases](https://github.com/webship/workspace-bugzilla/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/bugzilla) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Bugzilla, the open-source bug tracker, for the [Webship Workspace](https://github.com/webship/workspace), a
 container-based workspace (DDEV by default). The plugin brings:
 
@@ -26,6 +30,8 @@ bash core/scripts/plugins.sh --activate bugzilla --with-needs
 bash core/scripts/plugins.sh --install bugzilla --with-needs
 bash core/scripts/plugins.sh --configure bugzilla
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require bugzilla --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 ## What it needs
 
@@ -206,6 +212,19 @@ run closes the bugs it made; `--tidy` removes them.
 ## Sponsor
 
 Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of Bugzilla (the build makes them with its own tools).
+
+| User | Role in Bugzilla | What they can do |
+| --- | --- | --- |
+| `owner` | groups editcomponents, editbugs, canconfirm | Manages components, works bugs |
+| `developer` | groups editbugs, canconfirm | Works bugs |
+| `reporter` | (no group) | Files and edits own bugs |
+| `viewer` | (no group) | Reads and comments; edits only bugs they reported or are assigned |
+
+Roles as Bugzilla documents them: https://bugzilla.readthedocs.io/en/latest/administering/users.html
 
 ## License
 
